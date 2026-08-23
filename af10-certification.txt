@@ -1,0 +1,2 @@
+AF10 synthetic certification fixture.
+This file contains no credentials or production data.
